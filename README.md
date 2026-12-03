@@ -15,7 +15,7 @@ Here’s what we add to [Roam Research](https://roamresearch.com):
 
 ## Development
 
-Requires Node.js 24+.
+Requires Node.js 26+ (see `.node-version`).
 
 ```sh
 npm ci
